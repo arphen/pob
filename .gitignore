@@ -37,3 +37,7 @@ src/Data/TimelessJewelData/*.bin
 # Simplegraphic Debugging
 runtime/imgui.ini
 runtime/SimpleGraphic/SimpleGraphic.log
+
+# macOS build artifacts
+runtime/*.dylib
+../pob_build_temp/

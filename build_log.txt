@@ -1,0 +1,475 @@
+==========================================
+Path of Building - macOS Build Script
+==========================================
+
+[0;32m✓ Homebrew found[0m
+
+Checking dependencies...
+[0;32m✓ luajit already installed[0m
+[0;32m✓ cmake already installed[0m
+[0;32m✓ pkg-config already installed[0m
+[0;32m✓ curl already installed[0m
+[0;32m✓ glfw already installed[0m
+[0;32m✓ freetype already installed[0m
+[0;32m✓ glm already installed[0m
+
+Creating build directory...
+[0;32m✓ LuaJIT include path: /opt/homebrew/include/luajit-2.1[0m
+
+==========================================
+Building SimpleGraphic...
+==========================================
+Already up to date.
+Initializing git submodules...
+Bootstrapping vcpkg (this may take a while on first run)...
+Installing SimpleGraphic dependencies...
+Configuring SimpleGraphic build (this will download and build dependencies via vcpkg)...
+Note: First build can take 30+ minutes as vcpkg builds ANGLE and other libraries
+CMake Deprecation Warning at vcpkg/scripts/buildsystems/vcpkg.cmake:40 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:149 (include)
+  CMakeLists.txt:2 (project)
+
+
+-- Running vcpkg install
+Detecting compiler hash for triplet arm64-osx...
+Compiler found: /usr/bin/c++
+The following packages will be built and installed:
+  * abseil:arm64-osx@20240116.2#3 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/abseil/dcd1d7ce3c896f86473b155e608bb9cfdaae2d94
+    angle:arm64-osx@chromium_5414#8 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf
+    curl[core,non-http,sectransp,ssl]:arm64-osx@8.8.0#3 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/curl/2924ae75a54112be27209863ebe3d343da7541ba
+  * egl-registry:arm64-osx@2024-01-25 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/egl-registry/d883db43133dd223c4ffdbef4193943f6784d43a
+    fmt:arm64-osx@10.2.1#2 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/fmt/f6f4efa01a5e9ac627f0c6687af8b6b317fbbe42
+    glfw3:arm64-osx@3.4#1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/glfw3/3.4_1
+    gli:arm64-osx@2021-07-06#3 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/gli/2021-07-06_3
+  * glm:arm64-osx@1.0.1#3 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/glm/f8b09027afe97c717e95bd81d1d4f37c057d1c78
+    luajit:arm64-osx@2025-07-24#1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/luajit/2025-07-24_1
+    ms-gsl:arm64-osx@4.0.0#1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/ms-gsl/7d8da50e7ffaa4a1460036950f527b0a5e64c02a
+  * opengl-registry:arm64-osx@2024-02-10#1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/opengl-registry/22f7aa58ee78c9f0db904b6251e9265f2be26f9d
+    pkgconf:arm64-osx@2.2.0 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/pkgconf/cacd18e2bc70298fcf4665ff6f14238b6071013e
+    re2:arm64-osx@2024-06-01 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/re2/f583b8b9d194d943c7409dce77b31e9d2fd17c4d
+    sol2:arm64-osx@3.3.1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/sol2/803f41c884606248b07d343e13716c1135da7957
+  * vcpkg-cmake:arm64-osx@2024-04-23 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/vcpkg-cmake/e74aa1e8f93278a8e71372f1fa08c3df420eb840
+  * vcpkg-cmake-config:arm64-osx@2024-05-23 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/vcpkg-cmake-config/97a63e4bc1a17422ffe4eff71da53b4b561a7841
+  * vcpkg-cmake-get-vars:arm64-osx@2023-12-31 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/vcpkg-cmake-get-vars/725c841810ceb8de33da68ea879eb8f0b4d6c94c
+  * vcpkg-tool-meson:arm64-osx@1.3.2#8 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/vcpkg-tool-meson/22011ab1f929bf881c5521272ee0818cb75dee1c
+    zlib:arm64-osx@1.3.1 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/zlib/3f05e04b9aededb96786a911a16193cdb711f0c9
+    zstd:arm64-osx@1.5.6 -- /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/zstd/796171d4d359b6786b8e1380fb6da8e677a9087b
+Additional packages (*) will be modified to complete this operation.
+Restored 3 package(s) from /Users/swozny/.cache/vcpkg/archives in 14.6 ms. Use --debug to see more details.
+Installing 1/20 vcpkg-cmake:arm64-osx@2024-04-23...
+Elapsed time to handle vcpkg-cmake:arm64-osx: 2.19 ms
+vcpkg-cmake:arm64-osx package ABI: 015a079bf4bdad6da5b62353496defebbb539ea999645706cf5a81aa232181c0
+Installing 2/20 zlib:arm64-osx@1.3.1...
+Elapsed time to handle zlib:arm64-osx: 3.43 ms
+zlib:arm64-osx package ABI: 2a2b6b843d2b899d90e2023df0c9af669168cbf9b0acdc8d76ee24337884e8c0
+Installing 3/20 vcpkg-cmake-config:arm64-osx@2024-05-23...
+Elapsed time to handle vcpkg-cmake-config:arm64-osx: 1.69 ms
+vcpkg-cmake-config:arm64-osx package ABI: c97638cb5b5c3d99895b8b3666a20240b05d79d4c0f2ebfe9d6132814b015d23
+Installing 4/20 egl-registry:arm64-osx@2024-01-25...
+Building egl-registry:arm64-osx@2024-01-25...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/egl-registry/d883db43133dd223c4ffdbef4193943f6784d43a: info: installing overlay port from here
+-- Using cached KhronosGroup-EGL-Registry-7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz.
+-- Cleaning sources at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/egl-registry/src/274f9019e6-49d6bdb34a.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/KhronosGroup-EGL-Registry-7db3005d4c2cb439f129a0adc931f3274f9019e6.tar.gz
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/egl-registry/src/274f9019e6-49d6bdb34a.clean
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/egl-registry_arm64-osx/share/egl-registry/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 11.1 ms.
+Elapsed time to handle egl-registry:arm64-osx: 141 ms
+egl-registry:arm64-osx package ABI: 7db27541290ef131024d8d7e0a7b5b69ce4eddddc197ee53ef24aa8e0fcf17f7
+Installing 5/20 opengl-registry:arm64-osx@2024-02-10#1...
+Building opengl-registry:arm64-osx@2024-02-10#1...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/opengl-registry/22f7aa58ee78c9f0db904b6251e9265f2be26f9d: info: installing overlay port from here
+-- Downloading https://github.com/KhronosGroup/OpenGL-Registry/archive/3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz -> KhronosGroup-OpenGL-Registry-3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/KhronosGroup-OpenGL-Registry-3530768138c5ba3dfbb2c43c830493f632f7ea33.tar.gz
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/opengl-registry/src/f632f7ea33-4952f9ace9.clean
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/opengl-registry_arm64-osx/share/opengl-registry/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 59.8 ms.
+Elapsed time to handle opengl-registry:arm64-osx: 13 s
+opengl-registry:arm64-osx package ABI: e2c9faf55588019fd3c037265897775df0acb07a63192d5d7211f7f37beeaa9b
+Installing 6/20 angle:arm64-osx@chromium_5414#8...
+Building angle:arm64-osx@chromium_5414#8...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf: info: installing overlay port from here
+-- Downloading https://github.com/google/angle/archive/aa63ea230e0c507e7b4b164a30e502fb17168c17.tar.gz -> google-angle-aa63ea230e0c507e7b4b164a30e502fb17168c17.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/google-angle-aa63ea230e0c507e7b4b164a30e502fb17168c17.tar.gz
+-- Applying patch 001-fix-uwp.patch
+-- Applying patch 002-fix-builder-error.patch
+-- Applying patch 003-fix-mingw.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/angle/src/fb17168c17-ae4e4ce263.clean
+-- Downloading https://github.com/WebKit/WebKit/raw/bb1da00b9ba878d228a5e9834a0767dbca2fee43/Source/ThirdParty/ANGLE/gni-to-cmake.py -> gni-to-cmake.py...
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf/portfile.cmake:70 (vcpkg_find_acquire_program)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:30 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:149 (z_vcpkg_find_acquire_program_find_external)
+  buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf/portfile.cmake:70 (vcpkg_find_acquire_program)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:30 (cmake_parse_arguments):
+  The MIN_VERSION keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_MIN_VERSION variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:149 (z_vcpkg_find_acquire_program_find_external)
+  buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf/portfile.cmake:70 (vcpkg_find_acquire_program)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Downloading https://github.com/WebKit/WebKit/raw/bb1da00b9ba878d228a5e9834a0767dbca2fee43/Source/ThirdParty/ANGLE/include/CMakeLists.txt -> include_CMakeLists.txt...
+-- Downloading https://github.com/WebKit/WebKit/raw/bb1da00b9ba878d228a5e9834a0767dbca2fee43/Source/cmake/WebKitCompilerFlags.cmake -> WebKitCompilerFlags.cmake...
+-- Downloading https://github.com/WebKit/WebKit/raw/bb1da00b9ba878d228a5e9834a0767dbca2fee43/Source/cmake/WebKitMacros.cmake -> WebKitMacros.cmake...
+-- Fetching https://chromium.googlesource.com/chromium/src/third_party/zlib 44d9b490c721abdb923d5c6c23ac211e45ffb1a5...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/angle-44d9b490c721abdb923d5c6c23ac211e45ffb1a5.tar.gz
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/angle/src/1e45ffb1a5-02307f5894.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf/portfile.cmake:153 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+CMake Warning at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:344 (message):
+  The following variables are not used in CMakeLists.txt:
+
+      DISABLE_INSTALL_HEADERS
+
+  Please recheck them and remove the unnecessary options from the
+  `vcpkg_cmake_configure` call.
+
+  If these options should still be passed for whatever reason, please use the
+  `MAYBE_UNUSED_VARIABLES` argument.
+Call Stack (most recent call first):
+  buildtrees/versioning_/versions/angle/1729007831807f980abc75357ab0e73f0f9216cf/portfile.cmake:153 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+
+
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/angle_arm64-osx/share/angle/copyright
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/angle_arm64-osx/share/angle/usage
+-- Performing post-build validation
+Stored binaries in 1 destinations in 6.4 s.
+Elapsed time to handle angle:arm64-osx: 1.5 min
+angle:arm64-osx package ABI: dc840caf2eaf3a1cd9fe78e9b25ac3f45aba5a6f8151f1a9421faa01ff8854ea
+Installing 7/20 curl[core,non-http,sectransp,ssl]:arm64-osx@8.8.0#3...
+Building curl[core,non-http,sectransp,ssl]:arm64-osx@8.8.0#3...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/curl/2924ae75a54112be27209863ebe3d343da7541ba: info: installing overlay port from here
+-- Downloading https://github.com/curl/curl/archive/curl-8_8_0.tar.gz -> curl-curl-curl-8_8_0.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/curl-curl-curl-8_8_0.tar.gz
+-- Applying patch 0005_remove_imp_suffix.patch
+-- Applying patch 0020-fix-pc-file.patch
+-- Applying patch 0022-deduplicate-libs.patch
+-- Applying patch export-components.patch
+-- Applying patch dependencies.patch
+-- Applying patch cmake-config.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/curl/src/curl-8_8_0-45443dd72c.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  buildtrees/versioning_/versions/curl/2924ae75a54112be27209863ebe3d343da7541ba/portfile.cmake:64 (vcpkg_find_acquire_program)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  buildtrees/versioning_/versions/curl/2924ae75a54112be27209863ebe3d343da7541ba/portfile.cmake:66 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+CMake Warning at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:344 (message):
+  The following variables are not used in CMakeLists.txt:
+
+      PKG_CONFIG_EXECUTABLE
+
+  Please recheck them and remove the unnecessary options from the
+  `vcpkg_cmake_configure` call.
+
+  If these options should still be passed for whatever reason, please use the
+  `MAYBE_UNUSED_VARIABLES` argument.
+Call Stack (most recent call first):
+  buildtrees/versioning_/versions/curl/2924ae75a54112be27209863ebe3d343da7541ba/portfile.cmake:66 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+
+
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/curl_arm64-osx/lib/pkgconfig/libcurl.pc
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/curl_arm64-osx/debug/lib/pkgconfig/libcurl.pc
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/curl_arm64-osx/share/curl/vcpkg-cmake-wrapper.cmake
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/curl_arm64-osx/share/curl/usage
+-- Performing post-build validation
+Stored binaries in 1 destinations in 233 ms.
+Elapsed time to handle curl:arm64-osx: 24 s
+curl:arm64-osx package ABI: 4ee6f3e8795908412b1528ff592190de79bd5053b3db9c9ee2da792b9530ef96
+Installing 8/20 fmt:arm64-osx@10.2.1#2...
+Building fmt:arm64-osx@10.2.1#2...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/fmt/f6f4efa01a5e9ac627f0c6687af8b6b317fbbe42: info: installing overlay port from here
+-- Downloading https://github.com/fmtlib/fmt/archive/10.2.1.tar.gz -> fmtlib-fmt-10.2.1.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/fmtlib-fmt-10.2.1.tar.gz
+-- Applying patch fix-visibility.patch
+-- Applying patch fix-write-batch.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/fmt/src/10.2.1-a991065f88.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  buildtrees/versioning_/versions/fmt/f6f4efa01a5e9ac627f0c6687af8b6b317fbbe42/portfile.cmake:12 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/fmt_arm64-osx/lib/pkgconfig/fmt.pc
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  scripts/cmake/vcpkg_fixup_pkgconfig.cmake:193 (vcpkg_find_acquire_program)
+  buildtrees/versioning_/versions/fmt/f6f4efa01a5e9ac627f0c6687af8b6b317fbbe42/portfile.cmake:22 (vcpkg_fixup_pkgconfig)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/fmt_arm64-osx/debug/lib/pkgconfig/fmt.pc
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/fmt_arm64-osx/share/fmt/usage
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/fmt_arm64-osx/share/fmt/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 46.7 ms.
+Elapsed time to handle fmt:arm64-osx: 2.8 s
+fmt:arm64-osx package ABI: c261ce2eb9367dcc195fb0af070d8500de4ce4833467114d596948f9d4f7f1df
+Installing 9/20 glfw3:arm64-osx@3.4#1...
+Building glfw3:arm64-osx@3.4#1...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/glfw3/3.4_1: info: installing overlay port from here
+-- Downloading https://github.com/glfw/glfw/archive/3.4.tar.gz -> glfw-glfw-3.4.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/glfw-glfw-3.4.tar.gz
+-- Applying patch glfw-3.4_disable_dinput8.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/glfw3/src/3.4-225b16515d.clean
+GLFW3 currently requires the following libraries from the system package manager:
+    xinerama
+    xcursor
+    xorg
+    libglu1-mesa
+    pkg-config
+
+These can be installed via brew install libxinerama-dev libxcursor-dev xorg-dev libglu1-mesa-dev pkg-config
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/glfw3/3.4_1/portfile.cmake:42 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/glfw3_arm64-osx/lib/pkgconfig/glfw3.pc
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  scripts/cmake/vcpkg_fixup_pkgconfig.cmake:193 (vcpkg_find_acquire_program)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/glfw3/3.4_1/portfile.cmake:55 (vcpkg_fixup_pkgconfig)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Fixing pkgconfig file: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/glfw3_arm64-osx/debug/lib/pkgconfig/glfw3.pc
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/glfw3_arm64-osx/share/glfw3/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 50 ms.
+Elapsed time to handle glfw3:arm64-osx: 3.5 s
+glfw3:arm64-osx package ABI: dbffecaf86a76ccef205e771b4da161282ae4450beb29733859fca633312d50e
+Installing 10/20 glm:arm64-osx@1.0.1#3...
+Building glm:arm64-osx@1.0.1#3...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/glm/f8b09027afe97c717e95bd81d1d4f37c057d1c78: info: installing overlay port from here
+-- Downloading https://github.com/g-truc/glm/archive/1.0.1.tar.gz -> g-truc-glm-1.0.1.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/g-truc-glm-1.0.1.tar.gz
+-- Applying patch fix-clang.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/glm/src/1.0.1-cf6930f99d.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  buildtrees/versioning_/versions/glm/f8b09027afe97c717e95bd81d1d4f37c057d1c78/portfile.cmake:13 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/glm_arm64-osx/share/glm/copyright
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/glm_arm64-osx/share/glm/usage
+-- Performing post-build validation
+Stored binaries in 1 destinations in 99.5 ms.
+Elapsed time to handle glm:arm64-osx: 3.3 s
+glm:arm64-osx package ABI: b4351ea18d7c410065c9c9907ec80db56f9842b9b2059dba77b08bff1cae74a0
+Installing 11/20 gli:arm64-osx@2021-07-06#3...
+Building gli:arm64-osx@2021-07-06#3...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/gli/2021-07-06_3: info: installing overlay port from here
+-- Downloading https://github.com/g-truc/gli/archive/779b99ac6656e4d30c3b24e96e0136a59649a869.tar.gz -> g-truc-gli-779b99ac6656e4d30c3b24e96e0136a59649a869.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/g-truc-gli-779b99ac6656e4d30c3b24e96e0136a59649a869.tar.gz
+-- Applying patch bump-cmake-version.patch
+-- Applying patch disable-test.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/gli/src/a59649a869-6ecadceb99.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/gli/2021-07-06_3/portfile.cmake:14 (vcpkg_cmake_configure)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx
+-- Building arm64-osx-dbg
+-- Building arm64-osx-rel
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/gli_arm64-osx/share/gli/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 20.2 ms.
+Elapsed time to handle gli:arm64-osx: 2.7 s
+gli:arm64-osx package ABI: 6c6c5a097ff27d877a142d6add60c696b3de66ec5540ba0159673d0ea03dff0a
+Installing 12/20 vcpkg-cmake-get-vars:arm64-osx@2023-12-31...
+Building vcpkg-cmake-get-vars:arm64-osx@2023-12-31...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/versioning_/versions/vcpkg-cmake-get-vars/725c841810ceb8de33da68ea879eb8f0b4d6c94c: info: installing overlay port from here
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/vcpkg-cmake-get-vars_arm64-osx/share/vcpkg-cmake-get-vars/vcpkg_cmake_get_vars.cmake
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/vcpkg-cmake-get-vars_arm64-osx/share/vcpkg-cmake-get-vars/cmake_get_vars
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/vcpkg-cmake-get-vars_arm64-osx/share/vcpkg-cmake-get-vars/cmake_get_vars/CMakeLists.txt
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/vcpkg-cmake-get-vars_arm64-osx/share/vcpkg-cmake-get-vars/vcpkg-port-config.cmake
+-- Installing: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/packages/vcpkg-cmake-get-vars_arm64-osx/share/vcpkg-cmake-get-vars/copyright
+-- Performing post-build validation
+Stored binaries in 1 destinations in 7.29 ms.
+Elapsed time to handle vcpkg-cmake-get-vars:arm64-osx: 33.1 ms
+vcpkg-cmake-get-vars:arm64-osx package ABI: aebc75b22e157e8f54af4b26071b0e2f6fa5fc9852a25802069528184276774f
+Installing 13/20 luajit:arm64-osx@2025-07-24#1...
+Building luajit:arm64-osx@2025-07-24#1...
+/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/luajit/2025-07-24_1: info: installing overlay port from here
+-- Downloading https://github.com/LuaJIT/LuaJIT/archive/871db2c84ecefd70a850e03a6c340214a81739f0.tar.gz -> LuaJIT-LuaJIT-871db2c84ecefd70a850e03a6c340214a81739f0.tar.gz...
+-- Extracting source /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/downloads/LuaJIT-LuaJIT-871db2c84ecefd70a850e03a6c340214a81739f0.tar.gz
+-- Applying patch msvcbuild.patch
+-- Applying patch 003-do-not-set-macosx-deployment-target.patch
+-- Applying patch pob-wide-crt.patch
+-- Applying patch 005-do-not-pass-ld-e-macosx.patch
+-- Using source at /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/luajit/src/14a81739f0-31c815acd4.clean
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake/vcpkg_cmake_configure.cmake:116 (vcpkg_find_acquire_program)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/share/vcpkg-cmake-get-vars/vcpkg_cmake_get_vars.cmake:15 (vcpkg_cmake_configure)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/luajit/2025-07-24_1/portfile.cmake:19 (vcpkg_cmake_get_vars)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Getting CMake variables for arm64-osx
+-- Getting CMake variables for arm64-osx-dbg
+-- Getting CMake variables for arm64-osx-rel
+CMake Warning (dev) at scripts/cmake/vcpkg_find_acquire_program.cmake:70 (cmake_parse_arguments):
+  The INTERPRETER keyword was followed by an empty string or no value at all.
+  Policy CMP0174 is not set, so cmake_parse_arguments() will unset the
+  arg_INTERPRETER variable rather than setting it to an empty string.
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_find_acquire_program.cmake:143 (z_vcpkg_find_acquire_program_find_internal)
+  scripts/cmake/z_vcpkg_setup_pkgconfig_path.cmake:19 (vcpkg_find_acquire_program)
+  scripts/cmake/vcpkg_configure_make.cmake:816 (z_vcpkg_setup_pkgconfig_path)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/luajit/2025-07-24_1/portfile.cmake:79 (vcpkg_configure_make)
+  scripts/ports.cmake:192 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring arm64-osx-dbg
+CMake Error at scripts/cmake/vcpkg_execute_required_process.cmake:127 (message):
+    Command failed: /bin/bash -c "V=1 ././configure  \"BUILDMODE=static\" \"--disable-silent-rules\" \"--verbose\" \"--disable-shared\" \"--enable-static\" \"--prefix=/Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg_installed/arm64-osx/debug\" \"--bindir=\\${prefix}/../tools/luajit/debug/bin\" \"--sbindir=\\${prefix}/../tools/luajit/debug/sbin\" \"--libdir=\\${prefix}/lib\" \"--includedir=\\${prefix}/../include\" \"--datarootdir=\\${prefix}/share/luajit\""
+    Working Directory: /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/luajit/arm64-osx-dbg
+    Error code: 126
+    See logs for more information:
+      /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg/buildtrees/luajit/config-arm64-osx-dbg-err.log
+
+Call Stack (most recent call first):
+  scripts/cmake/vcpkg_configure_make.cmake:866 (vcpkg_execute_required_process)
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/vcpkg-ports/ports/luajit/2025-07-24_1/portfile.cmake:79 (vcpkg_configure_make)
+  scripts/ports.cmake:192 (include)
+
+
+error: building luajit:arm64-osx failed with: BUILD_FAILED
+Elapsed time to handle luajit:arm64-osx: 2.4 s
+Please ensure you're using the latest port files with `git pull` and `vcpkg update`.
+Then check for known issues at:
+  https://github.com/microsoft/vcpkg/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+luajit
+You can submit a new issue at:
+  https://github.com/microsoft/vcpkg/issues/new?title=[luajit]+Build+error+on+arm64-osx&body=Copy+issue+body+from+%2FUsers%2Fswozny%2FProjects%2Fpob_build_temp%2FPathOfBuilding-SimpleGraphic%2Fbuild%2Fvcpkg_installed%2Fvcpkg%2Fissue_body.md
+
+-- Running vcpkg install - failed
+CMake Deprecation Warning at vcpkg/scripts/buildsystems/vcpkg.cmake:876 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:149 (include)
+  CMakeLists.txt:2 (project)
+
+
+CMake Error at vcpkg/scripts/buildsystems/vcpkg.cmake:902 (message):
+  vcpkg install failed.  See logs for more information:
+  /Users/swozny/Projects/pob_build_temp/PathOfBuilding-SimpleGraphic/build/vcpkg-manifest-install.log
+Call Stack (most recent call first):
+  /opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:149 (include)
+  CMakeLists.txt:2 (project)
+
+
+CMake Error: CMake was unable to find a build program corresponding to "Unix Makefiles".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
+CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
+CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+-- Configuring incomplete, errors occurred!
